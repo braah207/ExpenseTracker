@@ -53,3 +53,47 @@
 החלופה המומלצת היא Three-Tier Architecture, מכיוון שהיא מתאימה לדרישות מערכת ExpenseTracker ולשמירת ההוצאות במסד נתונים.
 
 הפרדת המערכת לשכבות מאפשרת חלוקת אחריות ברורה, ביצוע חישובים בצד השרת, בדיקות נוחות והרחבת המערכת בעתיד.
+
+## Decision and Task Allocation – החלטות וחלוקת משימות
+
+### החלטות תכנוניות
+
+- הארכיטקטורה המומלצת היא Three-Tier Architecture.
+- ממשק המשתמש יפותח באמצעות HTML, CSS ו-JavaScript.
+- צד השרת יפותח באמצעות Node.js ו-Express.
+- הנתונים יישמרו במסד נתונים SQLite.
+- גרסת ה-MVP תתמקד בהוספת הוצאות, סינון לפי חודש וחישוב סיכומי הוצאות לפי קטגוריות.
+
+### חלוקת משימות בין חברות הצוות
+
+**בראאה:**
+- Proposal
+- README
+- UI Sketch
+- System Architecture
+- Design Pattern
+- AI Usage Documentation
+
+**דניה:**
+- Requirements
+- User Stories
+- Central User Story
+- Acceptance Tests
+- Use Case
+- Backlog
+- Use Case Diagram
+
+**שפאעה:**
+- Design Alternatives
+- Decision and Task Allocation
+- Class Diagram
+- Sequence Diagram
+- איחוד וארגון מסמך System Design
+
+### אחריות משותפת
+
+- העלאת התוצרים ל-GitHub באמצעות החשבונות האישיים.
+- בדיקה משותפת של התאמת התוצרים לדרישות המרצה.
+- סיוע הדדי ושמירה על חלוקת עבודה הוגנת.
+- בדיקת תקינות הקבצים והקישורים לפני ההגשה.
+- הגשה אישית הכוללת קישור ל-Commit הסופי ושמות חברות הצוות שתרמו להגשה.
