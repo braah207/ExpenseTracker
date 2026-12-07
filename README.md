@@ -61,7 +61,6 @@ ExpenseTracker היא מערכת אינטרנטית לניהול ומעקב אח
 
 ### Part 2 – Requirements
 
-- [System Requirements](docs/03-requirements.md)
 
 ### Part 3 – System Design
 
