@@ -63,7 +63,8 @@ ExpenseTracker היא מערכת אינטרנטית לניהול ומעקב אח
 
 
 ### Part 3 – System Design
-- [System Architecture & Design Pattern](docs/Design Pattern &System Architecture.docx)
+
+- [System Architecture & Design Pattern](docs/Design%20Pattern%20%26System%20Architecture.docx)
 
 - [UI Sketch](docs/ui-sketch.png)
 
