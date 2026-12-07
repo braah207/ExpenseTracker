@@ -87,6 +87,7 @@
 - Design Alternatives
 - Decision and Task Allocation
 - Class Diagram
+
 - Sequence Diagram
 - איחוד וארגון מסמך System Design
 
@@ -97,3 +98,8 @@
 - סיוע הדדי ושמירה על חלוקת עבודה הוגנת.
 - בדיקת תקינות הקבצים והקישורים לפני ההגשה.
 - הגשה אישית הכוללת קישור ל-Commit הסופי ושמות חברות הצוות שתרמו להגשה.
+## Class Diagram – תרשים מחלקות
+
+![Class Diagram](class-diagram.png.png)
+
+[Editable Class Diagram](class-diagram%20%282%29.drawio)
