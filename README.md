@@ -59,8 +59,10 @@ ExpenseTracker היא מערכת אינטרנטית לניהול ומעקב אח
 
 - [Project Proposal](docs/01-proposal.md)
 
-### Part 2 – Requirements
 
+## Part 2 – Requirements
+
+- [System Requirements](https://github.com/braah207/ExpenseTracker/blob/dania-practice/docs/03-requirements.md)
 
 ### Part 3 – System Design
 
