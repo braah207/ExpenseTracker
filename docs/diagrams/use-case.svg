@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="650" viewBox="0 0 800 650">
+
+  <rect width="800" height="650" fill="white"/>
+
+  <rect x="230" y="30" width="540" height="590"
+        fill="none" stroke="black" stroke-width="2"/>
+
+  <text x="500" y="65" text-anchor="middle"
+        font-family="Arial" font-size="24" font-weight="bold">
+    ExpenseTracker
+  </text>
+
+  <!-- Actor -->
+  <g stroke="black" stroke-width="3" fill="none">
+    <circle cx="90" cy="260" r="20"/>
+    <path d="M90 280 V350 M55 310 H125
+             M90 350 L60 395 M90 350 L120 395"/>
+  </g>
+
+  <text x="90" y="425" text-anchor="middle"
+        font-family="Arial" font-size="20">משתמש</text>
+
+  <!-- Associations -->
+  <g stroke="black" stroke-width="2">
+    <line x1="125" y1="310" x2="280" y2="130"/>
+    <line x1="125" y1="310" x2="280" y2="235"/>
+    <line x1="125" y1="310" x2="280" y2="340"/>
+    <line x1="125" y1="310" x2="280" y2="445"/>
+    <line x1="125" y1="310" x2="280" y2="550"/>
+  </g>
+
+  <!-- Use Cases -->
+  <g fill="#E5F2E9" stroke="#397354" stroke-width="2">
+    <ellipse cx="500" cy="130" rx="220" ry="40"/>
+    <ellipse cx="500" cy="235" rx="220" ry="40"/>
+    <ellipse cx="500" cy="340" rx="220" ry="40"/>
+    <ellipse cx="500" cy="445" rx="220" ry="40"/>
+    <ellipse cx="500" cy="550" rx="220" ry="40"/>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-size="20"
+     text-anchor="middle" fill="black">
+    <text x="500" y="137">הוספת הוצאה</text>
+    <text x="500" y="242">צפייה בהוצאות לפי חודש</text>
+    <text x="500" y="347">צפייה בסך ההוצאות החודשי</text>
+    <text x="500" y="452">צפייה בסיכום לפי קטגוריות</text>
+    <text x="500" y="557">זיהוי הקטגוריה המובילה</text>
+  </g>
+
+</svg>
