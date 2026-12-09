@@ -103,3 +103,13 @@
 ![Class Diagram](class-diagram.png.png)
 
 [Editable Class Diagram](class-diagram%20%282%29.drawio)
+
+## Sequence Diagram - תרשים רצף
+
+תרשים הרצף מתאר את תהליך הוספת הוצאה חדשה למערכת, החל מהזנת פרטי ההוצאה על ידי המשתמש, דרך בדיקת תקינות הנתונים ועד לשמירת ההוצאה במסד הנתונים.
+
+התרשים מציג שני תרחישים: נתונים תקינים ונתונים לא תקינים.
+
+![Sequence Diagram](sequence%20diagram-__.drawio.png)
+
+[Editable Sequence Diagram](sequence%20diagram.drawio)
