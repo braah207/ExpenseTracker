@@ -72,7 +72,7 @@ ExpenseTracker היא מערכת אינטרנטית לניהול ומעקב אח
 
 ### UML Diagrams
 
-
+- [Sequence Diagram – תרשים רצף](https://github.com/braah207/ExpenseTracker/blob/main/docs/sequence%20diagram-__.drawio.png)
 - [Use Case Diagram](https://github.com/braah207/ExpenseTracker/blob/dania-practice/docs/diagrams/use-case.svg)
 - [Class Diagram](docs/diagrams/class-diagram.png)
 ### Additional Documentation
