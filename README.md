@@ -75,6 +75,7 @@ ExpenseTracker היא מערכת אינטרנטית לניהול ומעקב אח
 - [Sequence Diagram – תרשים רצף](https://github.com/braah207/ExpenseTracker/blob/main/docs/sequence%20diagram-__.drawio.png)
 - [Use Case Diagram](https://github.com/braah207/ExpenseTracker/blob/dania-practice/docs/diagrams/use-case.svg)
 - [Class Diagram – תרשים מחלקות](https://github.com/braah207/ExpenseTracker/blob/main/docs/class-diagram.png.png)
+### Additional Documentation
 
 - [AI Usage Documentation](docs/ai-usage.md)
 - [Project Backlog](https://github.com/braah207/ExpenseTracker/projects)
