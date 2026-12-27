@@ -1,50 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="650" viewBox="0 0 800 650">
-
-  <rect width="800" height="650" fill="white"/>
-
-  <rect x="230" y="30" width="540" height="590"
-        fill="none" stroke="black" stroke-width="2"/>
-
-  <text x="500" y="65" text-anchor="middle"
-        font-family="Arial" font-size="24" font-weight="bold">
-    ExpenseTracker
-  </text>
-
-  <!-- Actor -->
-  <g stroke="black" stroke-width="3" fill="none">
-    <circle cx="90" cy="260" r="20"/>
-    <path d="M90 280 V350 M55 310 H125
-             M90 350 L60 395 M90 350 L120 395"/>
-  </g>
-
-  <text x="90" y="425" text-anchor="middle"
-        font-family="Arial" font-size="20">משתמש</text>
-
-  <!-- Associations -->
-  <g stroke="black" stroke-width="2">
-    <line x1="125" y1="310" x2="280" y2="130"/>
-    <line x1="125" y1="310" x2="280" y2="235"/>
-    <line x1="125" y1="310" x2="280" y2="340"/>
-    <line x1="125" y1="310" x2="280" y2="445"/>
-    <line x1="125" y1="310" x2="280" y2="550"/>
-  </g>
-
-  <!-- Use Cases -->
-  <g fill="#E5F2E9" stroke="#397354" stroke-width="2">
-    <ellipse cx="500" cy="130" rx="220" ry="40"/>
-    <ellipse cx="500" cy="235" rx="220" ry="40"/>
-    <ellipse cx="500" cy="340" rx="220" ry="40"/>
-    <ellipse cx="500" cy="445" rx="220" ry="40"/>
-    <ellipse cx="500" cy="550" rx="220" ry="40"/>
-  </g>
-
-  <g font-family="Arial, sans-serif" font-size="20"
-     text-anchor="middle" fill="black">
-    <text x="500" y="137">הוספת הוצאה</text>
-    <text x="500" y="242">צפייה בהוצאות לפי חודש</text>
-    <text x="500" y="347">צפייה בסך ההוצאות החודשי</text>
-    <text x="500" y="452">צפייה בסיכום לפי קטגוריות</text>
-    <text x="500" y="557">זיהוי הקטגוריה המובילה</text>
-  </g>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="900" viewBox="0 0 1220 900" role="img"><title>מקרי שימוש</title><rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="0" width="1220" height="74" rx="0" fill="#251B42" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="610.0" y="45.84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="white">מקרי שימוש במחשב ההדגמה</text>
+<rect x="220" y="105" width="966" height="664" rx="14" fill="#FCFBFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<text direction="ltr" x="702" y="141.8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="#251B42">ExpenseTracker</text>
+<ellipse cx="98" cy="347" rx="28.0" ry="28.0" fill="#F0EBFC" stroke="#5533A1" stroke-width="1.5"/>
+<line x1="98" y1="375" x2="98" y2="466" stroke="#251B42" stroke-width="3"/>
+<line x1="45" y1="402" x2="151" y2="402" stroke="#251B42" stroke-width="3"/>
+<line x1="98" y1="466" x2="54" y2="525" stroke="#251B42" stroke-width="3"/>
+<line x1="98" y1="466" x2="142" y2="525" stroke="#251B42" stroke-width="3"/>
+<text direction="rtl" x="98" y="572.14" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="21" fill="#251B42">משתמש</text>
+<line x1="151" y1="402" x2="294" y2="207" stroke="#61587C" stroke-width="1.6"/>
+<ellipse cx="511" cy="207" rx="217.0" ry="35.0" fill="#F0EBFC" stroke="#5533A1" stroke-width="1.5"/>
+<text direction="rtl" x="511" y="213.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#5533A1">הרשמה לחשבון אישי</text>
+<line x1="151" y1="402" x2="294" y2="309" stroke="#61587C" stroke-width="1.6"/>
+<ellipse cx="511" cy="309" rx="217.0" ry="35.0" fill="#F0EBFC" stroke="#5533A1" stroke-width="1.5"/>
+<text direction="rtl" x="511" y="315.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#5533A1">כניסה בשם וסיסמה</text>
+<line x1="151" y1="402" x2="294" y2="411" stroke="#61587C" stroke-width="1.6"/>
+<ellipse cx="511" cy="411" rx="217.0" ry="35.0" fill="#E4F7F0" stroke="#086852" stroke-width="1.5"/>
+<text direction="rtl" x="511" y="417.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#086852">הוספת הוצאה</text>
+<line x1="728" y1="411" x2="921" y2="482" stroke="#086852" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(921 482) rotate(20.197339846582523)"/>
+<rect x="757.5" y="388.65" width="103" height="20.7" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="809" y="404.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">«include»</text>
+<line x1="151" y1="402" x2="294" y2="513" stroke="#61587C" stroke-width="1.6"/>
+<ellipse cx="511" cy="513" rx="217.0" ry="35.0" fill="#E4F7F0" stroke="#086852" stroke-width="1.5"/>
+<text direction="rtl" x="511" y="519.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#086852">בחירת שנה וחודש וצפייה ברשימה</text>
+<line x1="728" y1="513" x2="890" y2="513" stroke="#086852" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(890 513) rotate(0.0)"/>
+<rect x="757.5" y="482.65" width="103" height="20.7" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="809" y="498.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">«include»</text>
+<line x1="151" y1="402" x2="294" y2="615" stroke="#61587C" stroke-width="1.6"/>
+<ellipse cx="511" cy="615" rx="217.0" ry="35.0" fill="#E4F7F0" stroke="#086852" stroke-width="1.5"/>
+<text direction="rtl" x="511" y="621.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#086852">צפייה בסיכום ובקטגוריות המובילות</text>
+<line x1="728" y1="615" x2="921" y2="544" stroke="#086852" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(921 544) rotate(-20.197339846582523)"/>
+<rect x="757.5" y="616.65" width="103" height="20.7" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="809" y="632.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">«include»</text>
+<line x1="151" y1="402" x2="294" y2="717" stroke="#61587C" stroke-width="1.6"/>
+<ellipse cx="511" cy="717" rx="217.0" ry="35.0" fill="#F0EBFC" stroke="#5533A1" stroke-width="1.5"/>
+<text direction="rtl" x="511" y="723.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#5533A1">יציאה מהחשבון וניקוי התצוגה</text>
+<ellipse cx="1020" cy="513" rx="130.0" ry="48.0" fill="#fff" stroke="#729D92" stroke-width="1.5"/>
+<text direction="rtl" x="1020" y="519.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#086852">אימות הפעלה פעילה</text>
+<text direction="rtl" x="610" y="815.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">הרשמה וכניסה נעשות בנפרד. לפני שמירה וקריאה נבדק החשבון הפעיל בכל בקשה.</text>
+<text direction="rtl" x="610" y="851.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#61587C">לכל משתמש אותן הרשאות. המשתמש רואה רק את ההוצאות שלו בחודש שנבחר.</text>
 </svg>

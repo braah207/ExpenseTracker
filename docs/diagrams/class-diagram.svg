@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1644" viewBox="0 0 1280 1644" role="img"><title>מחלקות וקשרים</title><rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="0" width="1280" height="74" rx="0" fill="#251B42" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="640.0" y="45.84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="white">מחלקות היישום ומבני הנתונים</text>
+<rect x="38" y="144" width="572" height="162" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="38" y="144" width="572" height="39" rx="0" fill="#DCF6ED" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="324.0" y="170.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">AccountView</text>
+<text direction="ltr" x="50" y="208.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ register()</text>
+<text direction="ltr" x="50" y="235.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ login()</text>
+<text direction="ltr" x="50" y="262.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ logout()</text>
+<text direction="ltr" x="50" y="289.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ showActiveUser(username)</text>
+<line x1="324" y1="306" x2="324" y2="392" stroke="#086852" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(324 392) rotate(90.0)"/>
+<text direction="ltr" x="393" y="354.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">«HTTP»</text>
+<rect x="38" y="392" width="572" height="162" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="38" y="392" width="572" height="39" rx="0" fill="#DCF6ED" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="324.0" y="418.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">AuthController</text>
+<text direction="ltr" x="50" y="456.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ register(input)</text>
+<text direction="ltr" x="50" y="483.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ login(input)</text>
+<text direction="ltr" x="50" y="510.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ me()</text>
+<text direction="ltr" x="50" y="537.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ logout()</text>
+<line x1="324" y1="554" x2="324" y2="612" stroke="#086852" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(324 612) rotate(90.0)"/>
+<text direction="ltr" x="393" y="588.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">«use»</text>
+<rect x="38" y="612" width="572" height="135" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="38" y="612" width="572" height="39" rx="0" fill="#DCF6ED" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="324.0" y="638.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">AuthService</text>
+<text direction="ltr" x="50" y="676.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ register(username, password): User</text>
+<text direction="ltr" x="50" y="703.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ authenticate(username, password): int</text>
+<text direction="ltr" x="50" y="730.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">- verifyPassword(password, hash): bool</text>
+<line x1="324" y1="747" x2="324" y2="813" stroke="#086852" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(324 813) rotate(90.0)"/>
+<text direction="ltr" x="393" y="785.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">«use»</text>
+<rect x="38" y="813" width="572" height="108" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="38" y="813" width="572" height="39" rx="0" fill="#DCF6ED" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="324.0" y="839.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">UserRepository</text>
+<text direction="ltr" x="50" y="877.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ findByName(username): User [0..1]</text>
+<text direction="ltr" x="50" y="904.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ create(username, passwordHash): User</text>
+<line x1="324" y1="921" x2="324" y2="987" stroke="#086852" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(324 987) rotate(90.0)"/>
+<text direction="ltr" x="393" y="959.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">«SQL»</text>
+<rect x="670" y="144" width="572" height="189" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="670" y="144" width="572" height="39" rx="0" fill="#F0EBFC" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="956.0" y="170.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#251B42">ExpenseView</text>
+<text direction="ltr" x="682" y="208.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ submitExpense()</text>
+<text direction="ltr" x="682" y="235.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ selectMonth(month)</text>
+<text direction="ltr" x="682" y="262.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ displayExpenses(expenses)</text>
+<text direction="ltr" x="682" y="289.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ displaySummary(summary)</text>
+<text direction="ltr" x="682" y="316.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ clearPrivateView()</text>
+<line x1="956" y1="333" x2="956" y2="392" stroke="#5533A1" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#5533A1" stroke-width="2" transform="translate(956 392) rotate(90.0)"/>
+<text direction="ltr" x="1025" y="367.6" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">«HTTP»</text>
+<rect x="670" y="392" width="572" height="162" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="670" y="392" width="572" height="39" rx="0" fill="#F0EBFC" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="956.0" y="418.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#251B42">ExpenseController</text>
+<text direction="ltr" x="682" y="456.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ addExpense(request)</text>
+<text direction="ltr" x="682" y="483.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ getExpensesByMonth(request)</text>
+<text direction="ltr" x="682" y="510.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ getSummary(request)</text>
+<text direction="ltr" x="682" y="537.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">- requireUser(request): int</text>
+<line x1="956" y1="554" x2="956" y2="612" stroke="#5533A1" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#5533A1" stroke-width="2" transform="translate(956 612) rotate(90.0)"/>
+<text direction="ltr" x="1025" y="588.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">«use»</text>
+<rect x="670" y="612" width="572" height="135" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="670" y="612" width="572" height="39" rx="0" fill="#F0EBFC" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="956.0" y="638.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#251B42">ExpenseService</text>
+<text direction="ltr" x="682" y="676.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ addExpense(userId, input): Expense</text>
+<text direction="ltr" x="682" y="703.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ getExpensesByMonth(userId, month): Expense[]</text>
+<text direction="ltr" x="682" y="730.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ getSummary(userId, month): Summary</text>
+<line x1="956" y1="747" x2="956" y2="813" stroke="#5533A1" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#5533A1" stroke-width="2" transform="translate(956 813) rotate(90.0)"/>
+<text direction="ltr" x="1025" y="785.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">«use»</text>
+<rect x="670" y="813" width="572" height="108" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="670" y="813" width="572" height="39" rx="0" fill="#F0EBFC" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="956.0" y="839.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#251B42">ExpenseRepository</text>
+<text direction="ltr" x="682" y="877.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ save(userId, expense): Expense</text>
+<text direction="ltr" x="682" y="904.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ findByMonth(userId, month): Expense[]</text>
+<line x1="956" y1="921" x2="956" y2="987" stroke="#5533A1" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#5533A1" stroke-width="2" transform="translate(956 987) rotate(90.0)"/>
+<text direction="ltr" x="1025" y="959.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">«SQL»</text>
+<text direction="rtl" x="640" y="109.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#61587C">חצים מקווקווים מסמנים תלות. שני הבקרים משתמשים באותה הפעלה בזיכרון לזיהוי החשבון.</text>
+<rect x="38" y="987" width="1204" height="48" rx="0" fill="#251B42" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="640" y="1017.8" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="20" fill="white">«database»   SQLite   /   data/ExpenseTracker.db</text>
+<rect x="38" y="1081" width="300" height="135" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="38" y="1081" width="300" height="39" rx="0" fill="#DCF6ED" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="188.0" y="1107.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">User</text>
+<text direction="ltr" x="50" y="1145.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ id: int</text>
+<text direction="ltr" x="50" y="1172.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ username: string</text>
+<text direction="ltr" x="50" y="1199.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">- passwordHash: string</text>
+<rect x="454" y="1081" width="372" height="189" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="454" y="1081" width="372" height="39" rx="0" fill="#F0EBFC" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="640.0" y="1107.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#251B42">Expense</text>
+<text direction="ltr" x="466" y="1145.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ id: int</text>
+<text direction="ltr" x="466" y="1172.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ userId: int</text>
+<text direction="ltr" x="466" y="1199.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ categoryId: int</text>
+<text direction="ltr" x="466" y="1226.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ amountAgorot: int</text>
+<text direction="ltr" x="466" y="1253.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ date: YYYY-MM-DD</text>
+<rect x="942" y="1081" width="300" height="108" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="942" y="1081" width="300" height="39" rx="0" fill="#DCF6ED" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="1092.0" y="1107.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">Category</text>
+<text direction="ltr" x="954" y="1145.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ id: int</text>
+<text direction="ltr" x="954" y="1172.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ name: string</text>
+<line x1="338" y1="1165" x2="454" y2="1165" stroke="#5533A1" stroke-width="1.6"/>
+<text direction="ltr" x="360" y="1150.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">1</text>
+<text direction="ltr" x="432" y="1150.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">0..*</text>
+<text direction="ltr" x="396.0" y="1188.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">owns</text>
+<line x1="826" y1="1165" x2="942" y2="1165" stroke="#5533A1" stroke-width="1.6"/>
+<text direction="ltr" x="848" y="1150.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">0..*</text>
+<text direction="ltr" x="920" y="1150.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">1</text>
+<text direction="ltr" x="884.0" y="1188.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">classified by</text>
+<text direction="rtl" x="640" y="1315.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#61587C">תוצאות חישוב חודשיות. הסיכום נוצר מתוך הוצאות החשבון שנבחר ומוחזר לממשק.</text>
+<rect x="38" y="1346" width="502" height="162" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="38" y="1346" width="502" height="39" rx="0" fill="#F0EBFC" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="289.0" y="1372.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#251B42">Summary</text>
+<text direction="ltr" x="50" y="1410.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ month: YYYY-MM</text>
+<text direction="ltr" x="50" y="1437.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ totalAgorot: int</text>
+<text direction="ltr" x="50" y="1464.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ categories: CategoryTotal[]</text>
+<text direction="ltr" x="50" y="1491.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ topCategoryIds: int[]</text>
+<rect x="742" y="1346" width="500" height="135" rx="6" fill="#FFFFFF" stroke="#BDB2DE" stroke-width="1.4"/>
+<rect x="742" y="1346" width="500" height="39" rx="0" fill="#DCF6ED" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="992.0" y="1372.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">CategoryTotal</text>
+<text direction="ltr" x="754" y="1410.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ categoryId: int</text>
+<text direction="ltr" x="754" y="1437.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ name: string</text>
+<text direction="ltr" x="754" y="1464.44" text-anchor="start" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">+ amountAgorot: int</text>
+<line x1="540" y1="1426" x2="742" y2="1426" stroke="#5533A1" stroke-width="1.6"/>
+<text direction="ltr" x="567" y="1410.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">1</text>
+<text direction="ltr" x="710" y="1410.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">0..*</text>
+<text direction="ltr" x="641" y="1453.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="15" fill="#61587C">categories</text>
+<rect x="28" y="1574" width="1224" height="38" rx="0" fill="#E4F7F0" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="640.0" y="1598.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#086852">לכל הוצאה בעלים וקטגוריה אחת. בחודש ללא הוצאות סכום החשבון הוא אפס ורשימת המובילות ריקה.</text>
+</svg>

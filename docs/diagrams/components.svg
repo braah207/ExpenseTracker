@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="1140" viewBox="0 0 1290 1140" role="img"><title>תלויות בין רכיבי התוכנה</title><rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="0" width="1290" height="74" rx="0" fill="#251B42" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="645.0" y="45.84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="white">רכיבי התוכנה   •   מי משתמש במי</text>
+<text direction="rtl" x="645" y="115.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="17" fill="#61587C">כל חץ מקווקו מצביע על הרכיב הנדרש לביצוע הפעולה. נתיבי החשבון וההוצאות חולקים את אותה הפעלה.</text>
+<rect x="40" y="154" width="440" height="117" rx="7" fill="#F1FBF7" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="428" y="174" width="28" height="33" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="422" y="180" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="422" y="193" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<text direction="ltr" x="260.0" y="180.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="260.0" y="213.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">AccountView</text>
+<text direction="rtl" x="260.0" y="248.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">הרשמה, כניסה ויציאה</text>
+<rect x="810" y="154" width="440" height="117" rx="7" fill="#F7F5FD" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="1198" y="174" width="28" height="33" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="1192" y="180" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="1192" y="193" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="ltr" x="1030.0" y="180.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="1030.0" y="213.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#5533A1">ExpenseView</text>
+<text direction="rtl" x="1030.0" y="248.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">טופס הוצאה, רשימה וסיכום</text>
+<rect x="40" y="363" width="440" height="117" rx="7" fill="#F1FBF7" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="428" y="383" width="28" height="33" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="422" y="389" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="422" y="402" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<text direction="ltr" x="260.0" y="389.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="260.0" y="422.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">AuthController</text>
+<text direction="rtl" x="260.0" y="457.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">ניהול הפעלה והחזרת שם המשתמש</text>
+<rect x="810" y="363" width="440" height="117" rx="7" fill="#F7F5FD" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="1198" y="383" width="28" height="33" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="1192" y="389" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="1192" y="402" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="ltr" x="1030.0" y="389.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="1030.0" y="422.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#5533A1">ExpenseController</text>
+<text direction="rtl" x="1030.0" y="457.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">זיהוי החשבון ואימות הקלט</text>
+<rect x="40" y="567" width="440" height="117" rx="7" fill="#F1FBF7" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="428" y="587" width="28" height="33" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="422" y="593" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="422" y="606" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<text direction="ltr" x="260.0" y="593.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="260.0" y="626.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">AuthService</text>
+<text direction="rtl" x="260.0" y="661.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">אימות פרטי הכניסה וגיבוב סיסמה</text>
+<rect x="810" y="567" width="440" height="117" rx="7" fill="#F7F5FD" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="1198" y="587" width="28" height="33" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="1192" y="593" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="1192" y="606" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="ltr" x="1030.0" y="593.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="1030.0" y="626.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#5533A1">ExpenseService</text>
+<text direction="rtl" x="1030.0" y="661.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">שמירה וחישוב לפי חשבון וחודש</text>
+<rect x="40" y="771" width="440" height="117" rx="7" fill="#F1FBF7" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="428" y="791" width="28" height="33" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="422" y="797" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="422" y="810" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<text direction="ltr" x="260.0" y="797.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="260.0" y="830.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">UserRepository</text>
+<text direction="rtl" x="260.0" y="865.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">איתור לפי שם ויצירת משתמש</text>
+<rect x="810" y="771" width="440" height="117" rx="7" fill="#F7F5FD" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="1198" y="791" width="28" height="33" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="1192" y="797" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="1192" y="810" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="ltr" x="1030.0" y="797.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="1030.0" y="830.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#5533A1">ExpenseRepository</text>
+<text direction="rtl" x="1030.0" y="865.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">שמירה ושליפה לפי בעלים ותאריך</text>
+<rect x="522" y="363" width="246" height="117" rx="7" fill="#F1FBF7" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="716" y="383" width="28" height="33" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="710" y="389" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<rect x="710" y="402" width="12" height="7" rx="0" fill="white" stroke="#086852" stroke-width="1.4"/>
+<text direction="ltr" x="645.0" y="389.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="645.0" y="422.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#086852">Session</text>
+<text direction="rtl" x="645.0" y="457.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">הפעלות בזיכרון</text>
+<rect x="355" y="978" width="580" height="117" rx="7" fill="#F7F5FD" stroke="#A99ACC" stroke-width="1.4"/>
+<rect x="883" y="998" width="28" height="33" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="877" y="1004" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<rect x="877" y="1017" width="12" height="7" rx="0" fill="white" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="ltr" x="645.0" y="1004.76" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="14" fill="#61587C">«component»</text>
+<text direction="ltr" x="645.0" y="1037.46" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="19" fill="#5533A1">SQLite</text>
+<text direction="rtl" x="645.0" y="1072.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#252037">שלוש טבלאות בקובץ משותף</text>
+<line x1="260" y1="271" x2="260" y2="363" stroke="#086852" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(260 363) rotate(90.0)"/>
+<rect x="109.0" y="305.96" width="302" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="260" y="322.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">/api/auth/*</text>
+<line x1="260" y1="480" x2="260" y2="567" stroke="#086852" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(260 567) rotate(90.0)"/>
+<rect x="109.0" y="512.46" width="302" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="260" y="528.94" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">register · authenticate</text>
+<line x1="260" y1="684" x2="260" y2="771" stroke="#086852" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(260 771) rotate(90.0)"/>
+<rect x="109.0" y="716.46" width="302" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="260" y="732.94" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">findByName · create</text>
+<line x1="260" y1="888" x2="260" y2="937" stroke="#086852" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="260" y1="937" x2="470" y2="937" stroke="#086852" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="470" y1="937" x2="470" y2="978" stroke="#086852" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(470 978) rotate(90.0)"/>
+<rect x="226.0" y="906.65" width="68" height="20.7" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="260" y="922.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">SQL</text>
+<line x1="1030" y1="271" x2="1030" y2="363" stroke="#5533A1" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#5533A1" stroke-width="2" transform="translate(1030 363) rotate(90.0)"/>
+<rect x="879.0" y="305.96" width="302" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="1030" y="322.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">/api/expenses · /api/summary</text>
+<line x1="1030" y1="480" x2="1030" y2="567" stroke="#5533A1" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#5533A1" stroke-width="2" transform="translate(1030 567) rotate(90.0)"/>
+<rect x="879.0" y="512.46" width="302" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="1030" y="528.94" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">addExpense · getSummary</text>
+<line x1="1030" y1="684" x2="1030" y2="771" stroke="#5533A1" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#5533A1" stroke-width="2" transform="translate(1030 771) rotate(90.0)"/>
+<rect x="879.0" y="716.46" width="302" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="1030" y="732.94" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">save · findByMonth</text>
+<line x1="1030" y1="888" x2="1030" y2="937" stroke="#5533A1" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="1030" y1="937" x2="820" y2="937" stroke="#5533A1" stroke-width="1.6" stroke-dasharray="7 5"/>
+<line x1="820" y1="937" x2="820" y2="978" stroke="#5533A1" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#5533A1" stroke-width="2" transform="translate(820 978) rotate(90.0)"/>
+<rect x="996.0" y="906.65" width="68" height="20.7" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="1030" y="922.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">SQL</text>
+<line x1="480" y1="422" x2="522" y2="422" stroke="#086852" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(522 422) rotate(0.0)"/>
+<line x1="810" y1="422" x2="768" y2="422" stroke="#5533A1" stroke-width="1.6" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#5533A1" stroke-width="2" transform="translate(768 422) rotate(180.0)"/>
+<text direction="ltr" x="645" y="525.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#251B42">session.userId</text>
+</svg>
