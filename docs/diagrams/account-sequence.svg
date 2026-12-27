@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1738" viewBox="0 0 1240 1738" role="img"><title>הרשמה, כניסה ויציאה</title><rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="0" width="1240" height="74" rx="0" fill="#251B42" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620.0" y="45.84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="white">מהרשמה לחשבון ועד יציאה בטוחה</text>
+<rect x="21" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="122" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">AccountView</text>
+<line x1="122" y1="145" x2="122" y2="1648" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="270" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="371" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">AuthController</text>
+<line x1="371" y1="145" x2="371" y2="1648" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="519" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="620" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">AuthService</text>
+<line x1="620" y1="145" x2="620" y2="1648" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="768" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="869" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">UserRepository</text>
+<line x1="869" y1="145" x2="869" y2="1648" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="1017" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="1118" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">SQLite</text>
+<line x1="1118" y1="145" x2="1118" y2="1648" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="28" y="162" width="1184" height="38" rx="0" fill="#F1EEFD" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620.0" y="186.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">הרשמה עצמית   •   שם אחיד וייחודי וגיבוב סיסמה</text>
+<line x1="122" y1="241" x2="371" y2="241" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(371 241) rotate(0.0)"/>
+<rect x="128.0" y="215.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="231.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">POST /api/auth/register</text>
+<line x1="371" y1="280" x2="620" y2="280" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(620 280) rotate(0.0)"/>
+<rect x="377.0" y="254.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="270.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">register(input)</text>
+<rect x="699.5" y="251.96" width="405" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="902" y="268.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#61587C">בודקים את הקלט לפני יצירת החשבון.</text>
+<rect x="14" y="298" width="1212" height="492" rx="0" fill="none" stroke="#9286AE" stroke-width="1.4"/>
+<rect x="15" y="299" width="316" height="32" rx="0" fill="#FFF0F3" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="173" y="320.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">alt [invalid input]</text>
+<rect x="444.0" y="304.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="321.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">השם או הסיסמה אינם עומדים בכללים. אין כתיבה.</text>
+<line x1="371" y1="367" x2="122" y2="367" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(122 367) rotate(180.0)"/>
+<rect x="128.0" y="341.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="357.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">400 Bad Request</text>
+<line x1="14" y1="388" x2="1226" y2="388" stroke="#9286AE" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="15" y="389" width="316" height="32" rx="0" fill="#F3EFFD" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="173" y="410.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">else [valid input]</text>
+<rect x="444.0" y="394.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="411.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">יוצרים גיבוב לסיסמה ורושמים רק את השם והגיבוב.</text>
+<line x1="620" y1="456" x2="869" y2="456" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(869 456) rotate(0.0)"/>
+<rect x="626.0" y="430.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="446.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">create(name, hash)</text>
+<line x1="869" y1="492" x2="1118" y2="492" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(1118 492) rotate(0.0)"/>
+<rect x="875.0" y="466.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="482.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">INSERT Users</text>
+<line x1="1118" y1="528" x2="869" y2="528" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(869 528) rotate(180.0)"/>
+<rect x="875.0" y="502.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="518.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">insert result</text>
+<line x1="869" y1="564" x2="620" y2="564" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(620 564) rotate(180.0)"/>
+<rect x="626.0" y="538.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="554.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">user / conflict</text>
+<line x1="620" y1="600" x2="371" y2="600" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(371 600) rotate(180.0)"/>
+<rect x="377.0" y="574.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="590.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">registered / name taken</text>
+<rect x="32" y="616" width="1176" height="162" rx="0" fill="none" stroke="#9286AE" stroke-width="1.4"/>
+<rect x="33" y="617" width="316" height="32" rx="0" fill="#FFF0F3" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="191" y="638.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">alt [name taken]</text>
+<rect x="444.0" y="622.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="639.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">השם תפוס. פרטי החשבון הקיים נשמרים.</text>
+<line x1="371" y1="678" x2="122" y2="678" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(122 678) rotate(180.0)"/>
+<rect x="128.0" y="652.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="668.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">409 Conflict</text>
+<line x1="32" y1="700" x2="1208" y2="700" stroke="#9286AE" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="33" y="701" width="316" height="32" rx="0" fill="#F3EFFD" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="191" y="722.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">else [created]</text>
+<rect x="444.0" y="706.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="723.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">לאחר יצירת החשבון עוברים למסך הכניסה.</text>
+<line x1="371" y1="764" x2="122" y2="764" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(122 764) rotate(180.0)"/>
+<rect x="128.0" y="738.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="754.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">201 Created</text>
+<rect x="28" y="812" width="1184" height="38" rx="0" fill="#F1EEFD" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620.0" y="836.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">כניסה נפרדת   •   אימות מול החשבון השמור</text>
+<line x1="122" y1="888" x2="371" y2="888" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(371 888) rotate(0.0)"/>
+<rect x="128.0" y="862.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="878.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">POST /api/auth/login</text>
+<line x1="371" y1="926" x2="620" y2="926" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(620 926) rotate(0.0)"/>
+<rect x="377.0" y="900.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="916.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">authenticate(input)</text>
+<line x1="620" y1="964" x2="869" y2="964" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(869 964) rotate(0.0)"/>
+<rect x="626.0" y="938.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="954.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">findByName(name)</text>
+<line x1="869" y1="1002" x2="1118" y2="1002" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(1118 1002) rotate(0.0)"/>
+<rect x="875.0" y="976.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="992.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">SELECT user</text>
+<line x1="1118" y1="1040" x2="869" y2="1040" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(869 1040) rotate(180.0)"/>
+<rect x="875.0" y="1014.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="1030.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">user / none</text>
+<line x1="869" y1="1078" x2="620" y2="1078" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(620 1078) rotate(180.0)"/>
+<rect x="626.0" y="1052.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="1068.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">user / none</text>
+<line x1="620" y1="1116" x2="371" y2="1116" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(371 1116) rotate(180.0)"/>
+<rect x="377.0" y="1090.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="1106.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">verified ID / failure</text>
+<rect x="672.0" y="1089.96" width="432" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="888" y="1106.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#61587C">מאמתים את הסיסמה מול הגיבוב.</text>
+<rect x="14" y="1134" width="1212" height="166" rx="0" fill="none" stroke="#9286AE" stroke-width="1.4"/>
+<rect x="15" y="1135" width="316" height="32" rx="0" fill="#FFF0F3" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="173" y="1156.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">alt [unknown name or bad password]</text>
+<rect x="444.0" y="1140.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="1157.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">הודעה אחידה לפרטים שגויים. לא נוצרת הפעלה.</text>
+<line x1="371" y1="1201" x2="122" y2="1201" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(122 1201) rotate(180.0)"/>
+<rect x="128.0" y="1175.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1191.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">401 Unauthorized</text>
+<line x1="14" y1="1221" x2="1226" y2="1221" stroke="#9286AE" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="15" y="1222" width="316" height="32" rx="0" fill="#F3EFFD" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="173" y="1243.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">else [verified]</text>
+<rect x="444.0" y="1227.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="1244.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">יוצרים הפעלה חדשה בזיכרון ועוגייה עם מזהה זמני.</text>
+<line x1="371" y1="1284" x2="122" y2="1284" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(122 1284) rotate(180.0)"/>
+<rect x="128.0" y="1258.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1274.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">200 OK + cookie</text>
+<rect x="28" y="1321" width="1184" height="38" rx="0" fill="#F1EEFD" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620.0" y="1345.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">חזרה למסך והחלפת משתמש   •   מאמתים את החשבון הפעיל מחדש</text>
+<line x1="122" y1="1397" x2="371" y2="1397" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(371 1397) rotate(0.0)"/>
+<rect x="128.0" y="1371.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1387.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">GET /api/auth/me</text>
+<rect x="14" y="1415" width="1212" height="151" rx="0" fill="none" stroke="#9286AE" stroke-width="1.4"/>
+<rect x="15" y="1416" width="316" height="32" rx="0" fill="#FFF0F3" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="173" y="1437.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">alt [no session]</text>
+<rect x="444.0" y="1421.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="1438.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">נדרשת כניסה. אין להציג נתונים קודמים.</text>
+<line x1="371" y1="1478" x2="122" y2="1478" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(122 1478) rotate(180.0)"/>
+<rect x="128.0" y="1452.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1468.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">401 Unauthorized</text>
+<line x1="14" y1="1491" x2="1226" y2="1491" stroke="#9286AE" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="15" y="1492" width="316" height="32" rx="0" fill="#F3EFFD" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="173" y="1513.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">else [active session]</text>
+<rect x="444.0" y="1497.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="1514.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">שם החשבון יוצג בראש המסך.</text>
+<line x1="371" y1="1553" x2="122" y2="1553" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(122 1553) rotate(180.0)"/>
+<rect x="128.0" y="1527.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1543.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">200 OK + username</text>
+<line x1="122" y1="1608" x2="371" y2="1608" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(371 1608) rotate(0.0)"/>
+<rect x="128.0" y="1582.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1598.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">POST /api/auth/logout</text>
+<line x1="371" y1="1646" x2="122" y2="1646" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(122 1646) rotate(180.0)"/>
+<rect x="128.0" y="1620.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1636.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">204 No Content</text>
+<rect x="520.0" y="1607.96" width="600" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="820" y="1624.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#61587C">מבטלים את ההפעלה בשירות ומסירים את העוגייה.</text>
+<rect x="28" y="1676" width="1184" height="38" rx="0" fill="#E4F7F0" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620.0" y="1700.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#086852">אחרי יציאה מנקים את המסך בכל הכרטיסיות. תשובות ישנות נשארות מחוץ לתצוגה.</text>
+</svg>

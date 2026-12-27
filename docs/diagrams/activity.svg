@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="1576" viewBox="0 0 1280 1576" role="img"><title>פעילות המשתמש</title><rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="0" width="1280" height="74" rx="0" fill="#251B42" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="640.0" y="45.84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="white">מסלול המשתמש   •   מכניסה לחשבון ועד יציאה</text>
+<ellipse cx="640" cy="113" rx="10.5" ry="10.5" fill="#251B42" stroke="#251B42" stroke-width="1.5"/>
+<line x1="640" y1="124" x2="640" y2="147" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 147) rotate(90.0)"/>
+<rect x="430.0" y="147" width="420" height="56" rx="18" fill="#F1EEFD" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="rtl" x="640" y="180.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">הרשמה במקרה הצורך וכניסה עם שם וסיסמה</text>
+<line x1="640" y1="203" x2="640" y2="237" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 237) rotate(90.0)"/>
+<polygon points="640,237 670,260 640,283 610,260" fill="#F1EBFD" stroke="#5B429D" stroke-width="1.8"/>
+<line x1="670" y1="260" x2="1020" y2="260" stroke="#992A44" stroke-width="1.9"/>
+<line x1="1020" y1="260" x2="1020" y2="203" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(1020 203) rotate(-90.0)"/>
+<rect x="758.0" y="230.96" width="170" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="843" y="247.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">[פרטים שגויים]</text>
+<rect x="893.0" y="147" width="254" height="56" rx="18" fill="#FFF0F3" stroke="#992A44" stroke-width="1.4"/>
+<text direction="rtl" x="1020" y="180.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#992A44">הודעת שגיאה</text>
+<line x1="893" y1="175" x2="850" y2="175" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(850 175) rotate(180.0)"/>
+<line x1="640" y1="283" x2="640" y2="339" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 339) rotate(90.0)"/>
+<rect x="658.5" y="299.96" width="153" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="735" y="316.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">[כניסה תקינה]</text>
+<rect x="387.0" y="339" width="506" height="56" rx="18" fill="#F1EEFD" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="rtl" x="640" y="372.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">בחירת חודש וטעינת הרשימה והסיכום של החשבון</text>
+<line x1="640" y1="395" x2="640" y2="430" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 430) rotate(90.0)"/>
+<polygon points="640,430 670,453 640,476 610,453" fill="#F1EBFD" stroke="#5B429D" stroke-width="1.8"/>
+<line x1="610" y1="453" x2="79" y2="453" stroke="#086852" stroke-width="1.9"/>
+<line x1="79" y1="453" x2="79" y2="1402" stroke="#086852" stroke-width="1.9"/>
+<line x1="79" y1="1402" x2="382" y2="1402" stroke="#086852" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#086852" transform="translate(382 1402) rotate(0.0)"/>
+<rect x="210.0" y="419.96" width="170" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="295" y="436.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">[יציאה מהחשבון]</text>
+<line x1="640" y1="476" x2="640" y2="529" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 529) rotate(90.0)"/>
+<rect x="647.0" y="488.96" width="170" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="732" y="505.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">[הוספת הוצאה]</text>
+<rect x="395.0" y="529" width="490" height="56" rx="18" fill="#F1EEFD" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="rtl" x="640" y="562.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">הזנת סכום, תאריך וקטגוריה ובדיקת ההפעלה והקלט</text>
+<line x1="640" y1="585" x2="640" y2="633" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 633) rotate(90.0)"/>
+<polygon points="640,633 670,656 640,679 610,656" fill="#F1EBFD" stroke="#5B429D" stroke-width="1.8"/>
+<line x1="610" y1="656" x2="275" y2="656" stroke="#992A44" stroke-width="1.9"/>
+<line x1="275" y1="656" x2="275" y2="1340" stroke="#992A44" stroke-width="1.9"/>
+<line x1="275" y1="1340" x2="516" y2="1340" stroke="#992A44" stroke-width="1.9"/>
+<line x1="516" y1="1340" x2="516" y2="1374" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(516 1374) rotate(90.0)"/>
+<rect x="330.0" y="621.96" width="170" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="415" y="638.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">[אין הפעלה]</text>
+<line x1="670" y1="656" x2="1066" y2="656" stroke="#992A44" stroke-width="1.9"/>
+<line x1="1066" y1="656" x2="1066" y2="585" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(1066 585) rotate(-90.0)"/>
+<rect x="763.0" y="622.96" width="170" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="848" y="639.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">[קלט שגוי]</text>
+<rect x="920.0" y="529" width="292" height="56" rx="18" fill="#FFF0F3" stroke="#992A44" stroke-width="1.4"/>
+<text direction="rtl" x="1066" y="562.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#992A44">תיקון השדה המסומן</text>
+<line x1="920" y1="557" x2="885" y2="557" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(885 557) rotate(180.0)"/>
+<line x1="640" y1="679" x2="640" y2="733" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 733) rotate(90.0)"/>
+<rect x="661.0" y="693.96" width="170" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="746" y="710.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">[הקלט תקין]</text>
+<rect x="404.0" y="733" width="472" height="56" rx="18" fill="#F1EEFD" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="rtl" x="640" y="766.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">ניסיון שמירה עבור המשתמש המחובר</text>
+<line x1="640" y1="789" x2="640" y2="837" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 837) rotate(90.0)"/>
+<polygon points="640,837 670,860 640,883 610,860" fill="#F1EBFD" stroke="#5B429D" stroke-width="1.8"/>
+<line x1="670" y1="860" x2="1066" y2="860" stroke="#992A44" stroke-width="1.9"/>
+<line x1="1066" y1="860" x2="1066" y2="789" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(1066 789) rotate(-90.0)"/>
+<rect x="743.5" y="827.96" width="207" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="847" y="844.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">[כשל כתיבה ודאי]</text>
+<rect x="895.5" y="733" width="341" height="56" rx="18" fill="#FFF0F3" stroke="#992A44" stroke-width="1.4"/>
+<text direction="rtl" x="1066" y="766.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#992A44">שמירת הטופס והסכום הקודם</text>
+<line x1="1236.5" y1="761" x2="1260" y2="761" stroke="#992A44" stroke-width="1.9"/>
+<line x1="1260" y1="761" x2="1260" y2="496" stroke="#992A44" stroke-width="1.9"/>
+<line x1="1260" y1="496" x2="836" y2="496" stroke="#992A44" stroke-width="1.9"/>
+<line x1="836" y1="496" x2="836" y2="529" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(836 529) rotate(90.0)"/>
+<line x1="640" y1="883" x2="640" y2="941" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 941) rotate(90.0)"/>
+<rect x="650.0" y="899.96" width="178" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="739" y="916.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">[השמירה אושרה]</text>
+<rect x="419.0" y="941" width="442" height="56" rx="18" fill="#F1EEFD" stroke="#5533A1" stroke-width="1.4"/>
+<text direction="rtl" x="640" y="974.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">קריאת הרשימה והסיכום של חודש ההוצאה</text>
+<line x1="640" y1="997" x2="640" y2="1044" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 1044) rotate(90.0)"/>
+<polygon points="640,1044 670,1067 640,1090 610,1067" fill="#F1EBFD" stroke="#5B429D" stroke-width="1.8"/>
+<line x1="670" y1="1067" x2="1070" y2="1067" stroke="#992A44" stroke-width="1.9"/>
+<line x1="1070" y1="1067" x2="1070" y2="997" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(1070 997) rotate(-90.0)"/>
+<rect x="756.0" y="1033.96" width="210" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="861" y="1050.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">[כשל זמני בקריאה]</text>
+<rect x="903.0" y="941" width="334" height="56" rx="18" fill="#FFF0F3" stroke="#992A44" stroke-width="1.4"/>
+<text direction="rtl" x="1070" y="974.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#992A44">ניסיון קריאה חוזר ללא שמירה</text>
+<line x1="903" y1="969" x2="861" y2="969" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(861 969) rotate(180.0)"/>
+<line x1="610" y1="1067" x2="275" y2="1067" stroke="#992A44" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#992A44" transform="translate(275 1067) rotate(180.0)"/>
+<rect x="332.0" y="1033.96" width="210" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="437" y="1050.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">[ההפעלה הסתיימה]</text>
+<line x1="640" y1="1090" x2="640" y2="1150" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 1150) rotate(90.0)"/>
+<rect x="665.0" y="1108.96" width="260" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="795" y="1125.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">[אותו חודש ואותו חשבון]</text>
+<rect x="378.5" y="1150" width="523" height="56" rx="18" fill="#E4F7F0" stroke="#086852" stroke-width="1.4"/>
+<text direction="rtl" x="640" y="1183.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#086852">הצגת הרשימה, הסכום והקטגוריות המובילות</text>
+<line x1="640" y1="1206" x2="640" y2="1247" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 1247) rotate(90.0)"/>
+<rect x="407.0" y="1247" width="466" height="56" rx="18" fill="#E4F7F0" stroke="#086852" stroke-width="1.4"/>
+<text direction="rtl" x="640" y="1280.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#086852">בחירת יציאה בסיום ההדגמה</text>
+<line x1="640" y1="1303" x2="640" y2="1374" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 1374) rotate(90.0)"/>
+<rect x="382.0" y="1374" width="516" height="56" rx="18" fill="#E4F7F0" stroke="#086852" stroke-width="1.4"/>
+<text direction="rtl" x="640" y="1407.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#086852">ביטול ההפעלה, ניקוי התצוגה וחזרה למסך הכניסה</text>
+<line x1="640" y1="1430" x2="640" y2="1464" stroke="#5533A1" stroke-width="1.6"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(640 1464) rotate(90.0)"/>
+<ellipse cx="640" cy="1481" rx="17.0" ry="17.0" fill="white" stroke="#251B42" stroke-width="1.5"/>
+<ellipse cx="640" cy="1481" rx="10.5" ry="10.5" fill="#251B42" stroke="#251B42" stroke-width="1.5"/>
+<text direction="rtl" x="640" y="1543.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="400" font-size="16" fill="#61587C">בהחלפת חשבון מתעלמים מתשובות קודמות. אם תוצאת השמירה אינה ידועה, בודקים את הרשימה לפני ניסיון נוסף.</text>
+</svg>

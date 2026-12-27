@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="2065" viewBox="0 0 1240 2065" role="img"><title>שמירה ועדכון הרשימה והסיכום</title><rect width="100%" height="100%" fill="white"/>
+<rect x="0" y="0" width="1240" height="74" rx="0" fill="#251B42" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620.0" y="45.84" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="26" fill="white">שמירת הוצאה ועדכון המסך בחשבון הפעיל</text>
+<rect x="21" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="122" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">ExpenseView</text>
+<line x1="122" y1="145" x2="122" y2="1960" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="270" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="371" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">ExpenseController</text>
+<line x1="371" y1="145" x2="371" y2="1960" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="519" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="620" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">ExpenseService</text>
+<line x1="620" y1="145" x2="620" y2="1960" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="768" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="869" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">ExpenseRepository</text>
+<line x1="869" y1="145" x2="869" y2="1960" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<rect x="1017" y="94" width="202" height="51" rx="8" fill="#EEEAFB" stroke="#D1C4EC" stroke-width="1.4"/>
+<text direction="ltr" x="1118" y="125.12" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="18" fill="#251B42">SQLite</text>
+<line x1="1118" y1="145" x2="1118" y2="1960" stroke="#B7AECF" stroke-width="1.4" stroke-dasharray="7 5"/>
+<line x1="122" y1="190" x2="371" y2="190" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(371 190) rotate(0.0)"/>
+<rect x="128.0" y="164.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="180.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">POST /api/expenses</text>
+<rect x="450.0" y="164.96" width="660" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="780" y="181.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#61587C">קודם בודקים את ההפעלה. מזהה החשבון מגיע ממנה בלבד.</text>
+<rect x="14" y="212" width="1212" height="1772" rx="0" fill="none" stroke="#9286AE" stroke-width="1.4"/>
+<rect x="15" y="213" width="316" height="32" rx="0" fill="#FFF0F3" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="173" y="234.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">alt [no active session]</text>
+<rect x="444.0" y="218.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="235.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">ההפעלה חסרה או הסתיימה. אין כתיבה או שליפה.</text>
+<line x1="371" y1="282" x2="122" y2="282" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(122 282) rotate(180.0)"/>
+<rect x="128.0" y="256.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="272.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">401 Unauthorized</text>
+<rect x="530.0" y="254.96" width="540" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="800" y="271.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">מנקים נתונים אישיים וחוזרים למסך הכניסה.</text>
+<line x1="14" y1="303" x2="1226" y2="303" stroke="#9286AE" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="15" y="304" width="316" height="32" rx="0" fill="#FFF0F3" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="173" y="325.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">else [invalid input]</text>
+<rect x="444.0" y="309.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="326.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">המשתמש מחובר. שדה אינו תקין או שנשלח מזהה בעלים.</text>
+<line x1="371" y1="373" x2="122" y2="373" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(122 373) rotate(180.0)"/>
+<rect x="128.0" y="347.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="363.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">400 Bad Request</text>
+<rect x="510.0" y="346.96" width="580" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="800" y="363.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">מציגים שגיאה ומשאירים את הרשימה ואת הסכום ללא שינוי.</text>
+<line x1="14" y1="394" x2="1226" y2="394" stroke="#9286AE" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="15" y="395" width="316" height="32" rx="0" fill="#F3EFFD" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="173" y="416.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">else [valid session and input]</text>
+<rect x="444.0" y="400.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="417.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">הקלט תקין. מנסים לכתוב פעם אחת.</text>
+<line x1="371" y1="465" x2="620" y2="465" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(620 465) rotate(0.0)"/>
+<rect x="377.0" y="439.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="455.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">addExpense(U, input)</text>
+<line x1="620" y1="504" x2="869" y2="504" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(869 504) rotate(0.0)"/>
+<rect x="626.0" y="478.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="494.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">save(U, expense)</text>
+<line x1="869" y1="543" x2="1118" y2="543" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(1118 543) rotate(0.0)"/>
+<rect x="875.0" y="517.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="533.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">INSERT + COMMIT</text>
+<rect x="136.0" y="502.96" width="278" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="275" y="519.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#5533A1">U = session.userId</text>
+<rect x="32" y="565" width="1176" height="1403" rx="0" fill="none" stroke="#9286AE" stroke-width="1.4"/>
+<rect x="33" y="566" width="316" height="32" rx="0" fill="#FFF0F3" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="191" y="587.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">alt [write failed]</text>
+<rect x="444.0" y="571.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="588.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">כשל ודאי לפני השלמת הכתיבה. מבטלים את הפעולה.</text>
+<line x1="1118" y1="635" x2="869" y2="635" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(869 635) rotate(180.0)"/>
+<rect x="875.0" y="609.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="625.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">write failed</text>
+<line x1="869" y1="673" x2="620" y2="673" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(620 673) rotate(180.0)"/>
+<rect x="626.0" y="647.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="663.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">save failed</text>
+<line x1="620" y1="711" x2="371" y2="711" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(371 711) rotate(180.0)"/>
+<rect x="377.0" y="685.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="701.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">SAVE_FAILED</text>
+<line x1="371" y1="749" x2="122" y2="749" stroke="#992A44" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#992A44" stroke-width="2" transform="translate(122 749) rotate(180.0)"/>
+<rect x="128.0" y="723.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="739.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">500 Internal Server Error</text>
+<rect x="542.0" y="721.96" width="560" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="822" y="738.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">שומרים את פרטי הטופס. הסכום נותר 100 ₪.</text>
+<line x1="32" y1="770" x2="1208" y2="770" stroke="#9286AE" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="33" y="771" width="316" height="32" rx="0" fill="#F3EFFD" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="191" y="792.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">else [saved]</text>
+<rect x="444.0" y="776.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="793.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">הכתיבה אושרה. בוחרים את חודש ההוצאה.</text>
+<line x1="1118" y1="839" x2="869" y2="839" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(869 839) rotate(180.0)"/>
+<rect x="875.0" y="813.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="829.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">new id</text>
+<line x1="869" y1="877" x2="620" y2="877" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(620 877) rotate(180.0)"/>
+<rect x="626.0" y="851.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="867.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">saved expense</text>
+<line x1="620" y1="915" x2="371" y2="915" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(371 915) rotate(180.0)"/>
+<rect x="377.0" y="889.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="905.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">saved expense</text>
+<line x1="371" y1="953" x2="122" y2="953" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(122 953) rotate(180.0)"/>
+<rect x="128.0" y="927.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="943.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">201 Created</text>
+<rect x="635.0" y="925.96" width="290" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="780" y="942.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">M = 2026-11</text>
+<rect x="28" y="974" width="1184" height="38" rx="0" fill="#F1EEFD" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620.0" y="998.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">רשימת ההוצאות   •   בודקים שוב את ההפעלה לפני כל קריאה</text>
+<line x1="122" y1="1053" x2="371" y2="1053" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(371 1053) rotate(0.0)"/>
+<rect x="128.0" y="1027.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1043.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">GET /api/expenses?month=M</text>
+<line x1="371" y1="1091" x2="620" y2="1091" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(620 1091) rotate(0.0)"/>
+<rect x="377.0" y="1065.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="1081.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">getExpensesByMonth(U, M)</text>
+<line x1="620" y1="1129" x2="869" y2="1129" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(869 1129) rotate(0.0)"/>
+<rect x="626.0" y="1103.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="1119.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">findByMonth(U, M)</text>
+<line x1="869" y1="1167" x2="1118" y2="1167" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(1118 1167) rotate(0.0)"/>
+<rect x="875.0" y="1141.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="1157.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">SELECT by user + period</text>
+<line x1="1118" y1="1205" x2="869" y2="1205" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(869 1205) rotate(180.0)"/>
+<rect x="875.0" y="1179.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="1195.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">rows</text>
+<line x1="869" y1="1243" x2="620" y2="1243" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(620 1243) rotate(180.0)"/>
+<rect x="626.0" y="1217.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="1233.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">expenses</text>
+<line x1="620" y1="1281" x2="371" y2="1281" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(371 1281) rotate(180.0)"/>
+<rect x="377.0" y="1255.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="1271.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">expenses</text>
+<line x1="371" y1="1319" x2="122" y2="1319" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(122 1319) rotate(180.0)"/>
+<rect x="128.0" y="1293.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1309.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">200 OK + list</text>
+<rect x="28" y="1340" width="1184" height="38" rx="0" fill="#F1EEFD" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620.0" y="1364.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#5533A1">סיכום ההוצאות   •   אותו חשבון ואותו חודש</text>
+<line x1="122" y1="1419" x2="371" y2="1419" stroke="#5533A1" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#5533A1" transform="translate(371 1419) rotate(0.0)"/>
+<rect x="128.0" y="1393.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1409.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#5533A1">GET /api/summary?month=M</text>
+<line x1="371" y1="1457" x2="620" y2="1457" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(620 1457) rotate(0.0)"/>
+<rect x="377.0" y="1431.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="1447.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">getSummary(U, M)</text>
+<line x1="620" y1="1495" x2="869" y2="1495" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(869 1495) rotate(0.0)"/>
+<rect x="626.0" y="1469.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="1485.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">findByMonth(U, M)</text>
+<line x1="869" y1="1533" x2="1118" y2="1533" stroke="#252037" stroke-width="1.9"/>
+<path d="M0 0 L-11 -5 L-11 5 Z" fill="#252037" transform="translate(1118 1533) rotate(0.0)"/>
+<rect x="875.0" y="1507.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="1523.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#252037">SELECT by user + period</text>
+<line x1="1118" y1="1571" x2="869" y2="1571" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(869 1571) rotate(180.0)"/>
+<rect x="875.0" y="1545.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="993.5" y="1561.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">rows</text>
+<line x1="869" y1="1609" x2="620" y2="1609" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(620 1609) rotate(180.0)"/>
+<rect x="626.0" y="1583.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="744.5" y="1599.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">expenses</text>
+<line x1="620" y1="1647" x2="371" y2="1647" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(371 1647) rotate(180.0)"/>
+<rect x="377.0" y="1621.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="495.5" y="1637.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">summary</text>
+<rect x="666.0" y="1620.96" width="420" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="876" y="1637.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#61587C">סכום, פירוט וכל הקטגוריות המובילות</text>
+<line x1="371" y1="1685" x2="122" y2="1685" stroke="#086852" stroke-width="1.9" stroke-dasharray="7 5"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(122 1685) rotate(180.0)"/>
+<rect x="128.0" y="1659.65" width="237" height="20.7" rx="0" fill="#ffffff" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="246.5" y="1675.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">200 OK + summary</text>
+<rect x="50" y="1706" width="1140" height="244" rx="0" fill="none" stroke="#9286AE" stroke-width="1.4"/>
+<rect x="51" y="1707" width="316" height="32" rx="0" fill="#F3EFFD" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="209" y="1728.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#086852">alt [both responses current]</text>
+<rect x="444.0" y="1712.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="1729.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">מציגים את שתי התשובות יחד רק אם החשבון והחודש עדיין נבחרים.</text>
+<line x1="122" y1="1762" x2="158" y2="1762" stroke="#086852" stroke-width="1.6"/>
+<line x1="158" y1="1762" x2="158" y2="1784" stroke="#086852" stroke-width="1.6"/>
+<line x1="158" y1="1784" x2="122" y2="1784" stroke="#086852" stroke-width="1.6"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(122 1784) rotate(180.0)"/>
+<rect x="169.0" y="1760.96" width="220" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="279" y="1777.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">displayExpenses()</text>
+<rect x="538.5" y="1762.96" width="555" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="816" y="1779.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">שתי הוצאות על מזון, 100 ו־50 ₪.</text>
+<line x1="122" y1="1808" x2="158" y2="1808" stroke="#086852" stroke-width="1.6"/>
+<line x1="158" y1="1808" x2="158" y2="1830" stroke="#086852" stroke-width="1.6"/>
+<line x1="158" y1="1830" x2="122" y2="1830" stroke="#086852" stroke-width="1.6"/>
+<path d="M-12 -6 L0 0 L-12 6" fill="none" stroke="#086852" stroke-width="2" transform="translate(122 1830) rotate(180.0)"/>
+<rect x="169.0" y="1806.96" width="220" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="279" y="1823.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">displaySummary()</text>
+<rect x="538.5" y="1808.96" width="555" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="816" y="1825.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#086852">הסך הוא 150 ₪. מזון מובילה עם 150 ₪.</text>
+<line x1="50" y1="1850" x2="1190" y2="1850" stroke="#9286AE" stroke-width="1.6" stroke-dasharray="7 5"/>
+<rect x="51" y="1851" width="316" height="32" rx="0" fill="#FFF0F3" stroke="none" stroke-width="1.4"/>
+<text direction="ltr" x="209" y="1872.1" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="15" fill="#992A44">else [context changed]</text>
+<rect x="444.0" y="1856.96" width="710" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="799" y="1873.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#992A44">מתעלמים מהתשובות הקודמות. אין שינוי בחשבון החדש.</text>
+<rect x="185.0" y="1904.96" width="870" height="22.08" rx="0" fill="white" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620" y="1921.44" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#61587C">לא מחזירים נתוני משתמש קודם למסך, גם בחזרה לכרטיסייה ישנה.</text>
+<rect x="28" y="2003" width="1184" height="38" rx="0" fill="#E4F7F0" stroke="none" stroke-width="1.4"/>
+<text direction="rtl" x="620.0" y="2027.78" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="17" fill="#086852">אם קריאה נכשלה אחרי אישור השמירה, חוזרים רק על הקריאות. בהיעדר הפעלה עוברים לכניסה.</text>
+</svg>
