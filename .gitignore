@@ -1,0 +1,15 @@
+node_modules/
+.vs/
+*.user
+*.log
+data/
+.env
+.env.*
+*.local
+secrets/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
