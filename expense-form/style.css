@@ -1,0 +1,84 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background-color: #f6f5fa;
+    color: #24203e;
+    margin: 0;
+    padding: 30px 16px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+#expenseForm {
+    background-color: white;
+    max-width: 420px;
+    margin: 0 auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+    #expenseForm div {
+        margin-bottom: 20px;
+    }
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d6d3df;
+    border-radius: 8px;
+    background-color: white;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+    input:focus, select:focus {
+        outline: 2px solid #7255c5;
+        outline-offset: 2px;
+    }
+
+button {
+    width: 100%;
+    padding: 13px;
+    background-color: #7255c5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+    button:hover {
+        background-color: #5940a5;
+    }
+
+    button:focus-visible {
+        outline: 3px solid #24203e;
+        outline-offset: 3px;
+    }
+
+span[role="alert"] {
+    display: block;
+    color: #b42318;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+[aria-invalid="true"] {
+    border-color: #b42318;
+}
