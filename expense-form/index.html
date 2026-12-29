@@ -43,7 +43,13 @@
     </form>
     <section id="expensesSection">
         <h2>רשימת ההוצאות</h2>
-
+<div>
+    <label for="monthFilter">בחירת חודש</label>
+    <input type="month" id="monthFilter">
+    <button type="button" id="clearMonthFilter">
+        הצגת כל ההוצאות
+    </button>
+</div>
         <p id="emptyExpenses">אין הוצאות להצגה</p>
 
         <table id="expensesTable" hidden>

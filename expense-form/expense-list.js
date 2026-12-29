@@ -1,3 +1,4 @@
+
 const expenses = [];
 
 const categoryNames = {
@@ -8,17 +9,26 @@ const categoryNames = {
     5: "אחר"
 };
 
+const monthFilter = document.getElementById("monthFilter");
+
 function renderExpenses() {
+    const selectedMonth = monthFilter.value;
+
+    const filteredExpenses = expenses.filter(expense =>
+        !selectedMonth ||
+        expense.date.startsWith(selectedMonth)
+    );
+
     const list = document.getElementById("expensesList");
     const table = document.getElementById("expensesTable");
     const empty = document.getElementById("emptyExpenses");
 
     list.replaceChildren();
 
-    empty.hidden = expenses.length > 0;
-    table.hidden = expenses.length === 0;
+    empty.hidden = filteredExpenses.length > 0;
+    table.hidden = filteredExpenses.length === 0;
 
-    for (const expense of expenses) {
+    for (const expense of filteredExpenses) {
         const row = list.insertRow();
 
         row.insertCell().textContent =
@@ -38,7 +48,16 @@ function addExpenseToList(expense) {
 
 document.addEventListener("accountChanged", function () {
     expenses.length = 0;
+    monthFilter.value = "";
     renderExpenses();
 });
+
+monthFilter.addEventListener("change", renderExpenses);
+
+document.getElementById("clearMonthFilter")
+    .addEventListener("click", function () {
+        monthFilter.value = "";
+        renderExpenses();
+    });
 
 renderExpenses();
