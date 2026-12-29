@@ -45,6 +45,8 @@ function isValidDate(value) {
 
 function mockSaveExpense(expense) {
     console.log("Mock expense:", expense);
+    addExpenseToList(expense);
+    resetExpenseForm();
 }
 
 function resetExpenseForm() {

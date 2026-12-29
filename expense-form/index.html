@@ -41,6 +41,24 @@
         <button type="submit">שמירה</button>
 
     </form>
+    <section id="expensesSection">
+        <h2>רשימת ההוצאות</h2>
+
+        <p id="emptyExpenses">אין הוצאות להצגה</p>
+
+        <table id="expensesTable" hidden>
+            <thead>
+                <tr>
+                    <th>סכום בשקלים</th>
+                    <th>תאריך</th>
+                    <th>קטגוריה</th>
+                </tr>
+            </thead>
+            <tbody id="expensesList"></tbody>
+        </table>
+    </section>
+
+    <script src="expense-list.js"></script>
     <script src="expense-form.js"></script>
 </body>
 </html>
