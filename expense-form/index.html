@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>הוספת הוצאה</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>הוספת הוצאה</h1>
+    <form id="expenseForm" novalidate>
+
+        <div>
+            <label for="amount">סכום בשקלים</label>
+            <input type="text" id="amount"
+                   inputmode="decimal" required
+                   aria-describedby="amountError">
+            <span id="amountError" role="alert"></span>
+        </div>
+
+        <div>
+            <label for="date">תאריך הוצאה</label>
+            <input type="date" id="date" required
+                   aria-describedby="dateError">
+            <span id="dateError" role="alert"></span>
+        </div>
+
+        <div>
+            <label for="category">קטגוריה</label>
+            <select id="category" required
+                    aria-describedby="categoryError">
+                <option value="">בחרי קטגוריה</option>
+                <option value="1">מזון</option>
+                <option value="2">תחבורה</option>
+                <option value="3">קניות</option>
+                <option value="4">בילוי</option>
+                <option value="5">אחר</option>
+            </select>
+            <span id="categoryError" role="alert"></span>
+        </div>
+
+        <button type="submit">שמירה</button>
+
+    </form>
+    <script src="expense-form.js"></script>
+</body>
+</html>
