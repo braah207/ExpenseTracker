@@ -82,3 +82,86 @@ span[role="alert"] {
 [aria-invalid="true"] {
     border-color: #b42318;
 }
+body {
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #5940a5;
+    font-size: 32px;
+}
+
+h2 {
+    text-align: center;
+    color: #5940a5;
+    margin-top: 30px;
+}
+
+#expenseForm {
+    max-width: 650px;
+    border: 1px solid #e5e0f0;
+}
+
+#monthFilter {
+    margin-bottom: 12px;
+}
+
+#clearMonthFilter {
+    background-color: #eee9fa;
+    color: #5940a5;
+    margin-bottom: 20px;
+}
+
+#clearMonthFilter:hover {
+    background-color: #ddd3f5;
+}
+
+#expensesTable {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+th {
+    background-color: #7255c5;
+    color: white;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f8f6fc;
+}
+
+#emptyExpenses {
+    text-align: center;
+    color: #777;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    #expenseForm {
+        padding: 18px;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
