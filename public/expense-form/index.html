@@ -41,6 +41,29 @@
         <button type="submit">שמירה</button>
 
     </form>
+    <section id="expenseListSection">
+        <h2>רשימת הוצאות</h2>
+
+        <label for="monthFilter">בחרי חודש ושנה</label>
+        <input type="month" id="monthFilter" required>
+        <button type="button" id="reloadExpenses">רענון הרשימה</button>
+        <p id="loadingExpenses" role="status" hidden>טוען הוצאות...</p>
+
+        <p id="emptyExpenses" role="status" hidden>אין הוצאות בחודש שנבחר.</p>
+
+        <p id="expensesError" role="alert" hidden>טעינת ההוצאות נכשלה.</p>
+        <table id="expensesTable" hidden>
+            <thead>
+                <tr>
+                    <th scope="col">סכום בשקלים</th>
+                    <th scope="col">תאריך</th>
+                    <th scope="col">קטגוריה</th>
+                </tr>
+            </thead>
+            <tbody id="expensesList"></tbody>
+        </table>
+    </section>
     <script src="expense-form.js"></script>
+    <script src="expense-list.js"></script>
 </body>
 </html>
